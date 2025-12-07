@@ -1,0 +1,4 @@
+﻿  Main.cpp
+\\mac\Home\Desktop\уник\не_мтуси\предметы\7_sem\RG\2d\Kostur\Source\Main.cpp(491,61): warning C4244: =: преобразование "int" в "float", возможна потеря данных
+\\mac\Home\Desktop\уник\не_мтуси\предметы\7_sem\RG\2d\Kostur\Source\Main.cpp(495,61): warning C4244: =: преобразование "int" в "float", возможна потеря данных
+  Kostur.vcxproj -> \\Mac\Home\Desktop\уник\не_мтуси\предметы\7_sem\RG\2d\Kostur\x64\Debug\Kostur.exe
